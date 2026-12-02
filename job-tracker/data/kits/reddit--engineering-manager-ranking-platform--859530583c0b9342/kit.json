@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-12-02T04:07:03.563Z",
+  "drafter": "template",
+  "job": {
+    "id": "859530583c0b9342",
+    "title": "Engineering Manager, Ranking Platform",
+    "company": "Reddit",
+    "location": "",
+    "remote": true,
+    "applyUrl": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ranking-platform",
+    "canonicalUrl": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ranking-platform",
+    "source": "weworkremotely",
+    "postedAt": "2026-11-23T18:32:25.000Z",
+    "employmentType": "",
+    "salary": null,
+    "match": {
+      "match": true,
+      "score": 5,
+      "reasons": [
+        "title matches engineering manager/director pattern",
+        "engineering department/team",
+        "engineering keyword in title"
+      ]
+    },
+    "attribution": "We Work Remotely RSS. Link back to the original posting."
+  },
+  "profileGaps": [
+    "email",
+    "phone",
+    "location",
+    "resumePath",
+    "workAuthorization"
+  ],
+  "fields": {
+    "fullName": "Renzo Ramos",
+    "firstName": "Renzo",
+    "lastName": "Ramos",
+    "preferredName": "Renzo",
+    "pronouns": "",
+    "email": "",
+    "phone": "",
+    "street": "",
+    "city": "",
+    "region": "",
+    "postalCode": "",
+    "country": "",
+    "locationString": "",
+    "timezone": "",
+    "website": "",
+    "portfolio": "",
+    "github": "",
+    "linkedin": "https://www.linkedin.com/in/rramosbarra",
+    "resumePath": "",
+    "coverLetterPath": "",
+    "currentEmployer": "D&H Distributing",
+    "currentTitle": "DevOps Manager",
+    "yearsExperience": "",
+    "workAuthorization": "",
+    "requiresVisaSponsorship": "",
+    "willingToRelocate": "",
+    "remotePreference": "",
+    "salaryExpectation": "",
+    "salaryCurrency": "",
+    "noticePeriod": "",
+    "earliestStartDate": "",
+    "references": "",
+    "howDidYouHear": "",
+    "gender": "",
+    "race": "",
+    "veteranStatus": "",
+    "disabilityStatus": "",
+    "headline": "Engineering and DevOps leader",
+    "summary": "20+ years of experience across enterprise applications, cloud modernization, secure software delivery, and global team leadership. Has led onshore and offshore teams, managed mission-critical applications, established delivery practices, and partnered with executives on technical roadmaps."
+  },
+  "evidence": [
+    "DevOps Manager; Application Development Manager; Technical Lead — D&H Distributing — 2020–present — Leads DevOps strategy, Azure CI/CD modernization, automation, security integration, and team development for enterprise applications.",
+    "leadership: Engineering management, Strategic roadmaps, Budget management, Talent development, Global teams",
+    "Senior Consultant — J2 Interactive — 2020 — Served as system architect for an Angular healthcare application, established a testing framework, and coached teams on security and code quality.",
+    "Managing Consultant; Mobile Offerings Manager — IBM and Computer Sciences Corporation — Earlier leadership experience; exact dates are not listed on the portfolio — Led SAP mobility and enterprise consulting engagements, managed offshore resources, built partner relationships, and established mobility practices.",
+    "Development Director — HCAnalytics — 2019–2020 — Designed Azure healthcare solutions, data pipelines, an AI-assisted patient engagement application, RPA processes, and executive analytics."
+  ],
+  "verifiedFactCount": 17,
+  "questions": [],
+  "standardScreening": [
+    {
+      "slug": "tell-us-about-yourself",
+      "question": "Tell us about yourself.",
+      "answer": "Renzo Ramos. Engineering and DevOps leader. 20+ years of experience across enterprise applications, cloud modernization, secure software delivery, and global team leadership. Has led onshore and offshore teams, managed mission-critical applications, established delivery practices, and partnered with executives on technical roadmaps. Verified highlights: DevOps Manager; Application Development Manager; Technical Lead — D&H Distributing — 2020–present — Leads DevOps strategy, Azure CI/CD modernization, automation, security integration, and team development for enterprise applications. leadership: Engineering management, Strategic roadmaps, Budget management, Talent development, Global teams Senior Consultant — J2 Interactive — 2020 — Served as system architect for an Angular healthcare application, established a testing framework, and coached teams on security and code quality."
+    },
+    {
+      "slug": "why-this-role",
+      "question": "Why are you interested in this role?",
+      "answer": "Engineering Manager, Ranking Platform at Reddit matches work I do: leading engineering teams to ship reliable software at scale. Relevant verified experience: DevOps Manager; Application Development Manager; Technical Lead — D&H Distributing — 2020–present — Leads DevOps strategy, Azure CI/CD modernization, automation, security integration, and team development for enterprise applications. leadership: Engineering management, Strategic roadmaps, Budget management, Talent development, Global teams [NEEDS INPUT: add 1-2 specific, true reasons this role appeals to you; I will not invent company facts]"
+    },
+    {
+      "slug": "why-this-company",
+      "question": "Why do you want to work at this company?",
+      "answer": "[NEEDS INPUT: a true, specific reason you want to work at Reddit — product, mission, people, tech, or market; I only know what this posting says and won't invent research]"
+    },
+    {
+      "slug": "experience-managing-teams",
+      "question": "Describe your experience managing engineering teams.",
+      "answer": "Areas: Engineering management, Strategic roadmaps, Budget management, Talent development, Global teams. DevOps Manager; Application Development Manager; Technical Lead — D&H Distributing — 2020–present — Leads DevOps strategy, Azure CI/CD modernization, automation, security integration, and team development for enterprise applications. leadership: Engineering management, Strategic roadmaps, Budget management, Talent development, Global teams Senior Consultant — J2 Interactive — 2020 — Served as system architect for an Angular healthcare application, established a testing framework, and coached teams on security and code quality."
+    },
+    {
+      "slug": "greatest-strength",
+      "question": "What is your greatest strength?",
+      "answer": "DevOps Manager; Application Development Manager; Technical Lead — D&H Distributing — 2020–present — Leads DevOps strategy, Azure CI/CD modernization, automation, security integration, and team development for enterprise applications. [NEEDS INPUT: pick/adjust your single greatest strength; grounded in your record]"
+    },
+    {
+      "slug": "greatest-weakness",
+      "question": "What is an area for growth / weakness?",
+      "answer": "[NEEDS INPUT: an honest area for growth + what you are doing about it; I will not invent a generic weakness]"
+    },
+    {
+      "slug": "work-authorization",
+      "question": "Are you legally authorized to work in this country?",
+      "answer": "[NEEDS INPUT: your work-authorization status]"
+    },
+    {
+      "slug": "visa-sponsorship",
+      "question": "Will you now or in the future require sponsorship for employment visa status?",
+      "answer": "[NEEDS INPUT: do you require visa sponsorship? (yes/no)]"
+    },
+    {
+      "slug": "salary-expectation",
+      "question": "What are your salary expectations?",
+      "answer": "[NEEDS INPUT: your salary expectation; check any stated band in the posting first]"
+    },
+    {
+      "slug": "notice-period",
+      "question": "What is your notice period / earliest start date?",
+      "answer": "[NEEDS INPUT: notice period / earliest start date]"
+    },
+    {
+      "slug": "relocation",
+      "question": "Are you willing to relocate?",
+      "answer": "[NEEDS INPUT: willing to relocate? (yes/no)]"
+    },
+    {
+      "slug": "remote-preference",
+      "question": "Remote, hybrid, or onsite preference?",
+      "answer": "[NEEDS INPUT: remote/hybrid/onsite preference]"
+    },
+    {
+      "slug": "how-did-you-hear",
+      "question": "How did you hear about this opportunity?",
+      "answer": "[NEEDS INPUT: how you found this posting; the app records the source per job]"
+    },
+    {
+      "slug": "why-leaving",
+      "question": "Why are you leaving your current role?",
+      "answer": "[NEEDS INPUT: honest, brief reason; nothing invented]"
+    },
+    {
+      "slug": "questions-for-us",
+      "question": "Do you have any questions for us?",
+      "answer": "What does success look like in the first 90 days for this Engineering Manager, Ranking Platform?\nHow is the team structured, and who would I partner with most closely?\nWhat are the biggest engineering challenges the team is facing right now?"
+    }
+  ],
+  "coverLetter": {
+    "text": "Renzo Ramos\nhttps://www.linkedin.com/in/rramosbarra\n\nDecember 1, 2026\n\nHiring Team at Reddit\n\nRE: Application for Engineering Manager, Ranking Platform\n\nDear Hiring Team,\n\nI'm writing to apply for Engineering Manager, Ranking Platform at Reddit. 20+ years of experience across enterprise applications, cloud modernization, secure software delivery, and global team leadership. I would welcome the chance to bring that experience to Reddit.\n\nWhat I can ground in my actual record relevant to this role:\n\n- DevOps Manager; Application Development Manager; Technical Lead — D&H Distributing — 2020–present — Leads DevOps strategy, Azure CI/CD modernization, automation, security integration, and team development for enterprise applications.\n- leadership: Engineering management, Strategic roadmaps, Budget management, Talent development, Global teams\n- Senior Consultant — J2 Interactive — 2020 — Served as system architect for an Angular healthcare application, established a testing framework, and coached teams on security and code quality.\n\nThe posting emphasizes “7+ years of experience building large-scale backend distributed systems, including substantial experience developing and shipping production software.”. Where my verified experience speaks to those points it is listed above; I haven't assumed anything beyond my record.\n\nThank you for your consideration. I'd be glad to discuss how my background fits Reddit's needs.\n\nSincerely,\nRenzo Ramos",
+    "source": "template",
+    "reviewRequired": true,
+    "groundedOn": [
+      "DevOps Manager; Application Development Manager; Technical Lead — D&H Distributing — 2020–present — Leads DevOps strategy, Azure CI/CD modernization, automation, security integration, and team development for enterprise applications.",
+      "leadership: Engineering management, Strategic roadmaps, Budget management, Talent development, Global teams",
+      "Senior Consultant — J2 Interactive — 2020 — Served as system architect for an Angular healthcare application, established a testing framework, and coached teams on security and code quality.",
+      "Managing Consultant; Mobile Offerings Manager — IBM and Computer Sciences Corporation — Earlier leadership experience; exact dates are not listed on the portfolio — Led SAP mobility and enterprise consulting engagements, managed offshore resources, built partner relationships, and established mobility practices.",
+      "Development Director — HCAnalytics — 2019–2020 — Designed Azure healthcare solutions, data pipelines, an AI-assisted patient engagement application, RPA processes, and executive analytics."
+    ]
+  },
+  "prefill": {
+    "bookmarklet": "[bookmarklet 8351 chars -> see prefill.js]",
+    "fieldCount": 10
+  },
+  "attachments": {
+    "resume": "[NEEDS INPUT: path to your resume file — upload manually; browsers block programmatic file fill]",
+    "coverLetterPath": "(use generated cover-letter.md draft; review first)",
+    "extra": []
+  },
+  "notes": [
+    "DRAFTS ONLY. Review every field and claim before submitting. Nothing is submitted for you.",
+    "[NEEDS INPUT ...] markers = information only you can provide; the app does not guess.",
+    "Voluntary self-identification (EEO) questions are never pre-filled.",
+    "File uploads (resume/cover letter) cannot be set programmatically by a bookmarklet; attach manually.",
+    "Verify that submitting is permitted by the job board/company; this tool does not auto-submit."
+  ],
+  "sources": [
+    "Source: We Work Remotely — link back to the original posting.",
+    "We Work Remotely RSS. Link back to the original posting.",
+    "Source: weworkremotely https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ranking-platform"
+  ]
+}

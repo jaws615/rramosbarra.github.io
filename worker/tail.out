@@ -1,0 +1,118 @@
+{
+    "wallTime": 38,
+    "cpuTime": 1,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "9565d065-efbf-49d3-8b89-63de79f52a63"
+    },
+    "scriptName": "renzo-resume-chat",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [
+        {
+            "message": [
+                "Workers AI request failed.",
+                "AiError"
+            ],
+            "level": "error",
+            "timestamp": 1796186685603
+        }
+    ],
+    "eventTimestamp": 1796186685562,
+    "event": {
+        "request": {
+            "url": "https://renzo-resume-chat.jaws615.workers.dev/api/chat",
+            "method": "POST",
+            "headers": {
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2600:4040:f013:3a00:c0cd:39c4:66fa:1896",
+                "cf-ipcountry": "US",
+                "cf-ray": "a637ad9fcd8db96b",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "59",
+                "content-type": "application/json",
+                "host": "renzo-resume-chat.jaws615.workers.dev",
+                "origin": "https://jaws615.github.io",
+                "user-agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.9818",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2600:4040:f013:3a00:c0cd:39c4:66fa:1896"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/1.1",
+                "requestPriority": "",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": [
+                    "Origin",
+                    "Content-Type",
+                    "User-Agent",
+                    "Host",
+                    "Content-Length",
+                    "Expect",
+                    "Connection"
+                ],
+                "clientTcpRtt": 10,
+                "clientQuicRtt": 0,
+                "colo": "EWR",
+                "asn": 701,
+                "asOrganization": "Verizon Business",
+                "country": "US",
+                "isEUCountry": false,
+                "city": "Paxtonia",
+                "continent": "NA",
+                "region": "Pennsylvania",
+                "regionCode": "PA",
+                "timezone": "America/New_York",
+                "longitude": "-76.79442",
+                "latitude": "40.31731",
+                "postalCode": "17112",
+                "metroCode": "566",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-AES256-GCM-SHA384",
+                "tlsClientRandom": "H822NzrXZkCbT6gkyMSR+inufYeiabugWmrO2UCaD68=",
+                "tlsClientCiphersSha1": "kTkJ+HAwBvIuoPFncb1wEDLcgfg=",
+                "tlsClientExtensionsSha1": "Bxwn0Bs0z+5dY69ZcqleTRGmlpE=",
+                "tlsClientExtensionsSha1Le": "sb2ftGg4/laBHA9Q/MJ4X/0+cJY=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "e4bba180b0c325b4c37d83b41fe25ffab14d04bd069d0194be6ccc605e164d1d6ee9ec96adcd943017ed631e09dd0627",
+                    "serverHandshake": "8f624f4e695aad150f3140845ea7cdb47c1ce1ce0ccec1604bdcb543ed50cbf51ab4f171a65eef997f191dae19b63122",
+                    "clientFinished": "27c2362f1ffe99a2ada9b2554caa4301bbd0db11d432a75b3ce617e520aa06074a8626424da1db9e94633c3501c40582",
+                    "serverFinished": "757f7fcc032794dedee0edb357085e5415480c1bd68e7c8fefe57e4c74906875814258d39efca91f616297c882920279"
+                },
+                "tlsClientHelloLength": "455",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 401970
+                }
+            }
+        },
+        "response": {
+            "status": 502
+        }
+    }
+}

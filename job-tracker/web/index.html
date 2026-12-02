@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>job-tracker — engineering manager / director applications</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>job-tracker</h1>
+  <p class="sub">Engineering-manager &amp; director roles · public job-board APIs · <strong>nothing is ever auto-submitted</strong></p>
+  <nav>
+    <button id="crawl" title="Fetch matching jobs from configured sources">↻ Crawl sources</button>
+    <button id="refresh">Refresh</button>
+    <select id="status-filter"><option value="">all statuses</option></select>
+    <input id="query" type="search" placeholder="search title / company / text…">
+    <a href="#profile" id="profile-link">Profile</a>
+  </nav>
+</header>
+
+<main>
+  <div id="crawl-status" class="muted"></div>
+  <div id="jobs" class="jobs"></div>
+  <div id="empty" class="empty hidden">No matching jobs yet. Add companies/sources and run <code>crawl</code>.</div>
+</main>
+
+<section id="profile" class="panel hidden">
+  <h2>Profile (grounded facts only — nothing invented)</h2>
+  <p class="muted">Fill what's true. Empty fields stay empty; the app never guesses your email, phone, salary, work authorization, or visa status. Personal data stays in your local <code>data/</code> folder.</p>
+  <div id="gaps" class="warn"></div>
+  <label>Full name <input id="p-fullName"></label>
+  <label>Email <input id="p-email" type="email"></label>
+  <label>Phone <input id="p-phone"></label>
+  <label>City <input id="p-city"></label>
+  <label>Region <input id="p-region"></label>
+  <label>Country <input id="p-country"></label>
+  <label>LinkedIn <input id="p-linkedin"></label>
+  <label>Portfolio / website <input id="p-portfolio"></label>
+  <label>Resume file path <input id="p-resumePath"></label>
+  <label>Work authorization <input id="p-workAuthorization" placeholder="e.g. US citizen / need sponsorship"></label>
+  <label>Requires visa sponsorship <select id="p-requiresVisaSponsorship"><option value="">unknown</option><option value="yes">yes</option><option value="no">no</option></select></label>
+  <label>Salary expectation <input id="p-salaryExpectation" placeholder="your words; nothing invented"></label>
+  <label>Notice period <input id="p-noticePeriod"></label>
+  <label>Earliest start date <input id="p-earliestStartDate"></label>
+  <label>Years experience <input id="p-yearsExperience"></label>
+  <label>Remote preference <select id="p-remotePreference"><option value="">unspecified</option><option>remote</option><option>hybrid</option><option>onsite</option><option>flexible</option></select></label>
+  <button id="save-profile">Save profile</button>
+  <p class="muted">Drafter:
+    <select id="drafter"><option value="template">template (offline, grounded)</option><option value="opencode">opencode (local server, grounded; falls back)</option></select>
+  </p>
+</section>
+
+<aside id="kit-panel" class="panel hidden">
+  <button id="close-kit">✕ close</button>
+  <div id="kit-content"></div>
+</aside>
+
+<script src="/app.js"></script>
+</body>
+</html>
