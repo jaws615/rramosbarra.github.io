@@ -171,7 +171,7 @@ async function handleChat(request, env, origin) {
 
     let result;
     try {
-        result = await env.AI.run(env.AI_MODEL || "@cf/meta/llama-3.1-8b-instruct", {
+        result = await env.AI.run(env.AI_MODEL || "@cf/meta/llama-3.3-70b-instruct-fp8-fast", {
             messages,
             max_tokens: Number(env.MAX_OUTPUT_TOKENS) || 320
         });
