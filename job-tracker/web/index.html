@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>job-tracker — engineering manager / director applications</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>job-tracker</h1>
+  <p class="sub">Engineering-manager &amp; director roles · public job-board APIs · <strong>nothing is ever auto-submitted</strong></p>
+  <nav>
+    <button id="crawl" title="Fetch matching jobs from configured sources">↻ Crawl sources</button>
+    <button id="refresh">Refresh</button>
+    <select id="statusFilter"><option value="">all statuses</option></select>
+    <input id="query" type="search" placeholder="filter…">
+  </nav>
+</header>
+<main>
+  <div id="crawlStatus" class="muted"></div>
+  <section id="addCompany">
+    <h2>Add a company (public ATS board)</h2>
+    <form id="companyForm">
+      <select id="ats"><option>greenhouse</option><option>lever</option><option>ashby</option><option>smartrecruiters</option><option>workable</option></select>
+      <input id="token" placeholder="board token (e.g. stripe)" required>
+      <button type="submit">Add</button>
+    </form>
+    <p class="muted">Only add companies whose public job board permits reading.</p>
+  </section>
+  <section id="jobs"><h2>Matched jobs</h2><div id="jobList"></div></section>
+  <section id="kitPane" hidden><h2>Application kit</h2><button id="closeKit">✕ close</button><div id="kitContent"></div></section>
+</main>
+<footer class="muted">Local only. Nothing invented. Review &amp; submit yourself.</footer>
+<script src="/app.js"></script>
+</body>
+</html>

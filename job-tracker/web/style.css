@@ -1,0 +1,24 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font: 15px/1.5 system-ui, sans-serif; margin: 0; background: #0f1115; color: #e6e6e6; }
+@media (prefers-color-scheme: light) { body { background: #fafafa; color: #111; } }
+header { padding: 16px 20px; border-bottom: 1px solid #333; }
+h1 { margin: 0 0 4px; font-size: 20px; } .sub { margin: 4px 0; }
+.muted { opacity: .65; font-size: 13px; } .warn { color: #d4a017; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+main { padding: 16px 20px; max-width: 1000px; }
+#addCompany { border: 1px solid #333; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; }
+#addCompany form { display: flex; gap: 8px; flex-wrap: wrap; }
+button, select, input { font: inherit; padding: 6px 10px; border-radius: 6px; border: 1px solid #555; background: #1c1f26; color: inherit; }
+@media (prefers-color-scheme: light) { button, select, input { background: #fff; color: #111; border-color: #bbb; } }
+button { cursor: pointer; } button:disabled { opacity: .5; cursor: default; }
+.job { border: 1px solid #333; border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
+.jobHead { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.badge { border: 1px solid #555; border-radius: 999px; padding: 2px 10px; font-size: 12px; white-space: nowrap; }
+.jobActions { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+a.btn { text-decoration: none; border: 1px solid #555; border-radius: 6px; padding: 6px 10px; }
+pre { white-space: pre-wrap; word-wrap: break-word; background: rgba(127,127,127,.12); padding: 10px; border-radius: 8px; }
+#kitPane { border: 1px solid #333; border-radius: 10px; padding: 14px; margin-top: 16px; }
+#bookmarklet { width: 100%; font-family: ui-monospace, monospace; font-size: 12px; }
+.q { border-top: 1px solid #333; padding-top: 8px; margin-top: 8px; }
+footer { padding: 16px 20px; }

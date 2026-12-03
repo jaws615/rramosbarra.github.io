@@ -1,0 +1,15 @@
+{
+  "name": "job-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Track engineering-manager/director job applications, crawl public job-board APIs, draft grounded application materials, prefill forms (you submit). Zero dependencies.",
+  "bin": { "job-tracker": "bin/job-tracker.js" },
+  "scripts": {
+    "start": "node bin/job-tracker.js serve",
+    "crawl": "node bin/job-tracker.js crawl",
+    "test": "node --test test/"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
