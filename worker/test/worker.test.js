@@ -24,7 +24,8 @@ function makeEnv(overrides = {}) {
         CHAT_RATE_LIMITER: { limit: async () => ({ success: true }) },
         CONTACT_RATE_LIMITER: { limit: async () => ({ success: true }) },
         AI: {
-            run: async (_model, input) => {
+            run: async (model, input) => {
+                env.lastModel = model;
                 env.lastMessages = input.messages;
                 return { response: "Renzo has 20+ years of technology experience." };
             }
@@ -60,9 +61,20 @@ test("chat uses resume facts, caps follow-up context, and returns CORS headers",
     assert.equal(response.status, 200);
     assert.equal(response.headers.get("Access-Control-Allow-Origin"), origin);
     assert.match((await response.json()).answer, /20\+/);
+    assert.equal(env.lastModel, "test-model");
     assert.equal(env.lastMessages.length, 14);
     assert.equal(env.lastMessages[0].role, "system");
     assert.match(env.lastMessages[0].content, /20\+ years/);
+});
+
+test("chat uses the supported default model when no model is configured", async () => {
+    const env = makeEnv({ AI_MODEL: undefined });
+    const response = await worker.fetch(request("/api/chat", {
+        question: "How long has Renzo worked in technology?"
+    }), env);
+
+    assert.equal(response.status, 200);
+    assert.equal(env.lastModel, "@cf/meta/llama-3.3-70b-instruct-fp8-fast");
 });
 
 test("chat rejects invalid origins before calling AI", async () => {
